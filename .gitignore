@@ -1,0 +1,8 @@
+data/
+.kaggle/
+kaggle.json
+*.env
+__pycache__/
+.ipynb_checkpoints/
+*.pkl
+*.model
