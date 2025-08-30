@@ -6,3 +6,6 @@ __pycache__/
 .ipynb_checkpoints/
 *.pkl
 *.model
+train.csv
+test.csv
+gender_submission.csv
